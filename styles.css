@@ -57,7 +57,21 @@ button,
     display: flex;
     background-color: #3882F6;
     border-radius: 8px;
+}
+
+button {
+    color: #F9FAF8;
+    font-weight: 600;
+    box-sizing: border-box;
+    width: 100px;
+    height: 30px;
     padding: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-one button {
+    border: none;
 }
 
 .section-one img {
@@ -124,10 +138,28 @@ h3 {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #F9FAF8;
+}
+
+.call-to-action {
+    align-items: center;
+    padding: 16px 64px;
+    gap: 64px;
 }
 
 .text-box p {
+    color: #F9FAF8;
+    font-size: 12px;
+    margin: 0;
+}
 
+.text-box .call {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.call-to-action button {
+    border: 1px solid #F9FAF8;
 }
 
 .footer {
