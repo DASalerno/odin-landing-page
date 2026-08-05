@@ -37,6 +37,11 @@ a {
     text-decoration: none;
 }
 
+.section-one,
+.section-two {
+    padding-bottom: 32px;
+}
+
 .section-one {
     flex: 1;
     justify-content: center;
