@@ -39,7 +39,13 @@ a {
 
 .section-one {
     flex: 1;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 32px;
+}
+
+.hero-main,
+.hero-secondary {
+    margin: 8px 0;
 }
 
 .hero-main {
